@@ -87,7 +87,7 @@ jobs:
             curl -sSfL https://awscli.amazonaws.com/awscli-exe-linux-aarch64.zip -o awscliv2.zip
             unzip -q awscliv2.zip && sudo ./aws/install
           }
-      - uses: aws-actions/configure-aws-credentials@v6.3.0
+      - uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           role-session-name: editguard-release-${{ github.run_id }}
