@@ -4,8 +4,8 @@
 name: nightly
 
 on:
-  schedule:
-    - cron: "30 20 * * *"  # 20:30 UTC = 02:00 IST
+  # schedule:
+   # - cron: "30 20 * * *"  # 20:30 UTC = 02:00 IST
   workflow_dispatch:
 
 permissions:
